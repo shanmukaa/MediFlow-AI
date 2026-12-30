@@ -11,7 +11,7 @@ A hospital can have empty beds while emergency patients still wait, because the 
 
 > All data is synthetic and all actions are simulated. The tool gives no diagnosis or treatment advice and is not for real hospital decisions.
 
-
+## Screenshots
 
 **Overview:** key figures, and alerts with a "Fix this" button
 
